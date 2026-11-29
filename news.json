@@ -1,40 +1,34 @@
 {
-"date": "2026-11-28",
+"date": "2026-11-29",
 "items": [
 {
-"title": "Angliya banki AI qarzlaridan ogohlantirdi",
-"body": "26-noyabr hisobotiga ko'ra, yirik bulut kompaniyalari 2026-yilda 305 mlrd dollardan ko'p obligatsiya chiqarishi mumkin. Balansdan tashqari majburiyatlar bilan ehtimoliy yuklamasi 4 trln dollardan sal oshiq.",
-"source": "Bank of England, StockAnalysis",
-"viz": "stat",
-"big": "$4 trln",
-"cap": "yirik bulut kompaniyalari yuklamasi (baho)"
-},
-{
-"title": "Shveytsariyada AI agentlar bilan kiberhujumlar tasdiqlandi",
-"body": "Kiberxavfsizlik idorasi rahbari SRF intervyusida 5 ta holatni, shundan 4 tasi muvaffaqiyatli bo'lganini aytdi. 3 tasi muhim infratuzilmaga qaratilgan, yirik uzilish qayd etilmagan. Boshqa nashrda muvaffaqiyatli hujumlar soni 2 ta deb berilgan.",
-"source": "SRF, techtimes.com orqali",
-"viz": "stat",
-"big": "5",
-"cap": "AI agentlar ishlatilgan holat"
-},
-{
-"title": "Nvidia 4 davlatga AI server yetkazishni to'xtatayotgani aytilmoqda",
-"body": "FT'ga ko'ra, kompaniya hamkorlariga Singapur, Malayziya, Tailand va Indoneziyaga yetkazishni to'xtatishni aytgan. Sabab AQShning Xitoy firmalari AI quvvatini ijaraga olishiga oid yangi cheklovi.",
-"source": "Financial Times, Tom's Hardware orqali",
+"title": "OpenAI Apple'ga qarshi da'vo kiritdi",
+"body": "27-noyabrda kiritilgan qarshi da'voda OpenAI Apple'ni tijorat sirlarini o'g'irlash va ta'minotchilarga bosim qilishda ayblayapti. Apple ayblovlarni rad etadi. Hozircha bular sudda isbotlanmagan.",
+"source": "BBC, 9to5Mac, AI Weekly orqali",
 "viz": "chat",
-"lines": [
-"Qayerga: 4 ta davlat",
-"Nima: AI serverlar",
-"Holat: FT xabari"
-]
+"lines": ["Da'vogar: OpenAI", "Ayblanuvchi: Apple", "Apple: rad etadi"]
 },
 {
-"title": "Tayvan o'sish prognozini 13,28% ga ko'tardi",
-"body": "Tayvan statistika idorasi 2026-yil YaIM prognozini 11,05% dan 13,28% ga oshirdi. SBS'ga ko'ra, bu 1978-yildan beri eng yuqori sur'at bo'ladi; asosiy turtki AI talabi va TSMC boshchiligidagi chip sanoati.",
-"source": "SBS News",
+"title": "SAP kiberhujumni tasdiqladi",
+"body": "Kompaniya ishlab chiqish infratuzilmasida shubhali faollikni tasdiqladi. Der Spiegel xabariga ko'ra, GitHub'dagi kod nusxalanib, o'zgartirilgan. SAP mijozlarning biznes ma'lumotlariga kirilmaganini aytmoqda.",
+"source": "SecurityWeek, AI Weekly orqali",
+"viz": "chat",
+"lines": ["Qayerda: ishlab chiqish tizimi", "Mijoz ma'lumoti: kirilmagan", "Chora: kalitlar almashtirildi"]
+},
+{
+"title": "Koreyada 2,4 GVtli AI data-markaz qurilishi boshlandi",
+"body": "28-noyabrda Donghae shahridagi GS loyihasi marosimida prezident Li Chje Myon qatnashdi. 1,2 GVtli ikki bosqich 2029 va 2030-yillarda tugashi rejalangan. Dastlabki 100 MVt 2028-yilning birinchi yarmiga mo'ljallangan.",
+"source": "Seoul Economic Daily, AI Weekly orqali",
 "viz": "stat",
-"big": "13,28%",
-"cap": "2026-yil YaIM o'sishi prognozi"
+"big": "2,4 GVt",
+"cap": "rejalashtirilgan umumiy quvvat"
+},
+{
+"title": "AI botlar restoranlarni qiynayapti",
+"body": "Guardian yozishicha, Meta Muse Britaniyada ishga tushgach, ayrim restoran egalari noroziligini bildirdi. Kamida bir restoran bronni faqat telefon orqali qabul qilishga o'tdi.",
+"source": "The Guardian, AI Weekly orqali",
+"viz": "chat",
+"lines": ["Yordamchi: Meta Muse", "Muammo: botlar orqali bron", "Yechim: telefon orqali bron"]
 }
 ]
 }
