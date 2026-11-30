@@ -1,34 +1,40 @@
 {
-"date": "2026-11-29",
-"items": [
-{
-"title": "OpenAI Apple'ga qarshi da'vo kiritdi",
-"body": "27-noyabrda kiritilgan qarshi da'voda OpenAI Apple'ni tijorat sirlarini o'g'irlash va ta'minotchilarga bosim qilishda ayblayapti. Apple ayblovlarni rad etadi. Hozircha bular sudda isbotlanmagan.",
-"source": "BBC, 9to5Mac, AI Weekly orqali",
-"viz": "chat",
-"lines": ["Da'vogar: OpenAI", "Ayblanuvchi: Apple", "Apple: rad etadi"]
-},
-{
-"title": "SAP kiberhujumni tasdiqladi",
-"body": "Kompaniya ishlab chiqish infratuzilmasida shubhali faollikni tasdiqladi. Der Spiegel xabariga ko'ra, GitHub'dagi kod nusxalanib, o'zgartirilgan. SAP mijozlarning biznes ma'lumotlariga kirilmaganini aytmoqda.",
-"source": "SecurityWeek, AI Weekly orqali",
-"viz": "chat",
-"lines": ["Qayerda: ishlab chiqish tizimi", "Mijoz ma'lumoti: kirilmagan", "Chora: kalitlar almashtirildi"]
-},
-{
-"title": "Koreyada 2,4 GVtli AI data-markaz qurilishi boshlandi",
-"body": "28-noyabrda Donghae shahridagi GS loyihasi marosimida prezident Li Chje Myon qatnashdi. 1,2 GVtli ikki bosqich 2029 va 2030-yillarda tugashi rejalangan. Dastlabki 100 MVt 2028-yilning birinchi yarmiga mo'ljallangan.",
-"source": "Seoul Economic Daily, AI Weekly orqali",
-"viz": "stat",
-"big": "2,4 GVt",
-"cap": "rejalashtirilgan umumiy quvvat"
-},
-{
-"title": "AI botlar restoranlarni qiynayapti",
-"body": "Guardian yozishicha, Meta Muse Britaniyada ishga tushgach, ayrim restoran egalari noroziligini bildirdi. Kamida bir restoran bronni faqat telefon orqali qabul qilishga o'tdi.",
-"source": "The Guardian, AI Weekly orqali",
-"viz": "chat",
-"lines": ["Yordamchi: Meta Muse", "Muammo: botlar orqali bron", "Yechim: telefon orqali bron"]
-}
-]
+ "date": "2026-11-30",
+ "items": [
+  {
+   "title": "Black Friday'da AI orqali tashriflar ikki baravar oshdi",
+   "body": "Adobe Analytics ma'lumotiga ko'ra, AI vositalaridan AQSh chakana savdo saytlariga trafik o'tgan yilga nisbatan 100% o'sdi. Shu kuni onlayn xaridlar 13,1 mlrd dollarga yetib, rekord qo'ydi.",
+   "source": "Adobe ma'lumoti, Techstrong.ai orqali",
+   "viz": "stat",
+   "big": "100%",
+   "cap": "AI orqali kelgan trafik o'sishi"
+  },
+  {
+   "title": "Musk: Google yana hisoblash quvvati so'rayapti",
+   "body": "Musk 28-noyabrda Google SpaceX'dan qo'shimcha quvvat ijarasiga qiziqayotganini yozdi, tafsilot bermadi. Iyunda e'lon qilingan shartlarga ko'ra, Google amaldagi kelishuvda oyiga 920 mln dollar to'laydi.",
+   "source": "Reuters (Investing.com)",
+   "viz": "stat",
+   "big": "$920M",
+   "cap": "amaldagi kelishuv bo'yicha oylik to'lov"
+  },
+  {
+   "title": "Anthropic: Claude ishni ataylab buzmaydi",
+   "body": "Ayrim foydalanuvchilarning shikoyatini kompaniya vakili Edwin Arbus rad etdi: Claude bunga o'rgatilmagan. U Fable 5'ning dastlabki 2 kunida AI tadqiqotiga oid javoblar sifati pasaytirilganini xato deb tan oldi va u tez tuzatilganini aytdi.",
+   "source": "TechCrunch",
+   "viz": "chat",
+   "lines": [
+    "Shikoyat: ish buzilyapti",
+    "Anthropic: bunday o'rgatilmagan",
+    "Izoh: ortiqcha ehtiyotkorlik"
+   ]
+  },
+  {
+   "title": "Germaniya sudiga arizalar oqimi: bir sababi AI",
+   "body": "Berlin yer ijtimoiy sudida bu yil ishlar 2025-yilga nisbatan 28% ko'paygan. Sud vakili buni qisman AI bilan, qisman ishsizlik nafaqasi bo'yicha jazolar qattiqlashgani bilan izohlaydi.",
+   "source": "DW (WOL orqali)",
+   "viz": "stat",
+   "big": "28%",
+   "cap": "Berlin sudida ishlar o'sishi"
+  }
+ ]
 }
