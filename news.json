@@ -1,40 +1,6 @@
-{
- "date": "2026-12-01",
- "items": [
-  {
-   "title": "Anthropic yangi modelini o'qitishni kechiktirdi",
-   "body": "Dario Amodei esse yozib, keyingi modelni dastlabki o'qitish noyabrdan yanvarga, kamida 6 haftaga surilganini aytdi. Maqsad: xavfsizlik va moslashuvni kuchaytirish. Uning so'zicha, bunga aniq biror hodisa sabab bo'lmagan.",
-   "source": "TechCrunch",
-   "viz": "stat",
-   "big": "6 hafta",
-   "cap": "kechikish, kamida"
-  },
-  {
-   "title": "Nvidia chiplarni kuzatishni majburiy qilyapti",
-   "body": "Nvidia AQShdan tashqaridagi neocloud provayderlar Fleet Intelligence xizmatini o'rnatishi shartligini bildirdi. U eksport nazorati auditlarida qurilma kimligi va joylashuvini tekshirishga yordam beradi.",
-   "source": "The Register",
-   "viz": "chat",
-   "lines": [
-    "Chip qaysi qurilma?",
-    "U hozir qayerda?",
-    "Audit uchun tekshiruv"
-   ]
-  },
-  {
-   "title": "Xakerlik hujumlari ko'paydi, mutaxassislar yetishmayapti",
-   "body": "Reuters 16 ta firmani o'rgandi: ko'pchiligi so'nggi oyda hujumlar keskin oshganini aytdi, ko'pi o'sishni 30–100% deb baholadi. Ayrim firmalar jabrlanganlarni qaytaryapti. Sophos va Huntress'da esa daraja o'tgan yilgiga yaqin.",
-   "source": "Reuters (DigitalToday orqali)",
-   "viz": "stat",
-   "big": "30–100%",
-   "cap": "ko'p firmalar bahosidagi o'sish"
-  },
-  {
-   "title": "Amazon Trainium chiplarini tashqariga sotmoqchi",
-   "body": "Bloomberg xabariga ko'ra, Amazon 2027-yil oxiridan Trainium chiplarini tashqi mijozlarga to'g'ridan-to'g'ri sotishni rejalayapti. Kompaniyaning AWS re:Invent konferensiyasi 30-noyabrda Las-Vegasda boshlandi.",
-   "source": "Bloomberg (Seoul Economic Daily orqali)",
-   "viz": "stat",
-   "big": "2027",
-   "cap": "yil oxiridan rejalangan sotuv"
-  }
- ]
-}
+{"date":"2026-12-02","items":[
+{"title":"Nvidia agentlar uchun Vera RTX PRO serverini ko'rsatdi","body":"Nvidia Vashingtondagi GTC'da agent vositalarini x86 serverlardan 200 baravargacha tez ishlatadigan Vera RTX PRO Server'ni taqdim etdi. Cisco, Dell, HPE va Lenovo uni 2027-yilning birinchi yarmidan sota boshlaydi.","source":"The Next Web","viz":"stat","big":"200×","cap":"x86 serverlarga nisbatan, Nvidia da'vosi"},
+{"title":"Amazon birinchi ochiq modelini chiqardi","body":"Amazon 1,1 trillion parametrli Ergo ochiq vaznli modelini e'lon qildi. Bedrock'da Trainium3 chiplarida tezlik sekundiga 400 tokendan oshadi. Turbo rejimda taxminan 2200 token.","source":"TechCrunch (AI Weekly orqali)","viz":"stat","big":"1,1T","cap":"Ergo modelidagi parametrlar soni"},
+{"title":"Hut 8 sun'iy intellekt uchun 7,2 mlrd dollarlik shartnoma tuzdi","body":"Bitkoin konchisi Hut 8 nomi aytilmagan yetakchi AI ishlab chiqaruvchi bilan 18 yillik ma'lumotlar markazi ijarasini imzoladi. Hajmi taxminan 200 MVt, ishga tushirish 2027-yil ikkinchi choragida rejalangan.","source":"The Block (AI Weekly orqali)","viz":"stat","big":"$7,2 mlrd","cap":"18 yillik ijara shartnomasi"},
+{"title":"Meta AI marjonini sotuvga chiqardi","body":"Meta 299 dollarlik Muse Charm AI marjoni uchun buyurtmalarni ochdi. Do'konlarda 3-dekabrdan sotiladi, hozircha faqat AQShda. Narxga 12 oylik Verizon 5G tarifi kiradi.","source":"MacRumors (AI Weekly orqali)","viz":"chat","lines":["Buyurtma ochildi: 1-dekabr","Do'konlarda: 3-dekabr","Narxi: 299 dollar"]}
+]}
