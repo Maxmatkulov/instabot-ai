@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "title": "TSMC yana 100 mlrd dollar kiritadi",
+   "body": "Kompaniya juma kuni Arizonadagi majmuasiga yana 100 milliard dollar sarflashini aytdi. E'lon beshinchi zavod poydevori marosimida yangradi.",
+   "source": "TechCrunch",
+   "viz": "stat",
+   "big": "100",
+   "cap": "mlrd dollar: Arizonaga qo'shimcha"
+  },
+  {
+   "title": "OpenAI daromadi: 50 mlrd dollar",
+   "body": "WSJ manbalariga ko'ra, noyabr oxirida yillik hisobdagi daromad 50 milliard dollarga yaqin bo'lgan. Bu ikki oy oldingi darajada, kutilganidan past. Kompaniya izoh bermadi.",
+   "source": "TechCrunch (WSJ orqali)",
+   "viz": "stat",
+   "big": "~50",
+   "cap": "mlrd dollar: yillik hisobdagi daromad"
+  },
+  {
+   "title": "Cognition 78 mlrd dollarga baholandi",
+   "body": "Devin dasturlash agentini yaratgan kompaniya 3 milliard dollardan ortiq sarmoya jalb qildi. Sentabrda u 48 milliard dollarga baholangan edi.",
+   "source": "TechCrunch",
+   "viz": "stat",
+   "big": "78",
+   "cap": "mlrd dollar: sentabrda 48 edi"
+  },
+  {
+   "title": "O'zbekiston 20 mlrd dollar kutmoqda",
+   "body": "Prezident raqamli texnologiyalarga 20 milliard dollar sarmoya jalb qilish maqsadini aytdi. Raqamli xizmatlar eksporti 2030-yilga borib kamida 5 milliard dollar bo'lishi kerak.",
+   "source": "Kun.uz",
+   "viz": "stat",
+   "big": "20",
+   "cap": "mlrd dollar: maqsad qilingan sarmoya"
+  }
+ ]
+}
