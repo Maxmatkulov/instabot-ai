@@ -1,10 +1,6 @@
 name: kanal-slotlar
-# Toshkent 12:00, 15:00, 18:00 = UTC 07:00, 10:00, 13:00. GitHub cron 5-20 daqiqa kechikishi mumkin.
+# Faqat qo'lda ishga tushiriladi: 12/15/18 ni server ichki rejalashtirgichi yuboradi (ikki marta chiqmasin).
 on:
-  schedule:
-    - cron: '0 7 * * *'
-    - cron: '0 10 * * *'
-    - cron: '0 13 * * *'
   workflow_dispatch:
     inputs:
       slot:
