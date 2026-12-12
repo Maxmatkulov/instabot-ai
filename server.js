@@ -1450,6 +1450,64 @@ app.get('/api/cron/slot', async (req, res) => {
   res.json(out);
 });
 
+// ───────── Instagram avto-joylash (jadval: public/ig-schedule.json) ─────────
+// [{"at":"2026-12-13 19:00","type":"reel","file":"reels/x.mp4","cover":"reels/x.jpg","caption":"..."},
+//  {"at":"...","type":"image","file":"posts/x.jpg","caption":"..."},
+//  {"at":"...","type":"carousel","files":["posts/1.jpg","posts/2.jpg"],"caption":"..."}]
+const igBusy = new Set();
+async function igWaitReady(id) {
+  for (let i = 0; i < 80; i++) {
+    const s = await igGet(`${id}?fields=status_code,status`);
+    if (s.status_code === 'FINISHED') return;
+    if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error(`konteyner ${s.status_code}: ${s.status || ''}`);
+    await new Promise((r) => setTimeout(r, 3000));
+  }
+  throw new Error('konteyner tayyor bo\'lmadi');
+}
+async function igPublish(item) {
+  const me = IG_USER_ID || 'me';
+  const url = (f) => `${PUBLIC_URL}/${f}`;
+  const make = async (body) => {
+    const c = await ig(`${me}/media`, body);
+    if (!c?.id) throw new Error('konteyner yaratilmadi (Logs\'da "❌ IG" qatori)');
+    await igWaitReady(c.id);
+    return c.id;
+  };
+  // Qayta ishga tushganda dublikat chiqmasin
+  const recent = (await igGet(`${me}/media?fields=caption,timestamp&limit=10`)).data || [];
+  if (recent.some((m) => (m.caption || '').trim() === item.caption.trim())) return { skipped: 'allaqachon e\'lon qilingan' };
+  let id;
+  if (item.type === 'reel') {
+    id = await make({ media_type: 'REELS', video_url: url(item.file), ...(item.cover ? { cover_url: url(item.cover) } : {}), caption: item.caption, share_to_feed: true });
+  } else if (item.type === 'image') {
+    id = await make({ image_url: url(item.file), caption: item.caption });
+  } else if (item.type === 'carousel') {
+    const children = [];
+    for (const f of item.files) children.push(await make({ image_url: url(f), is_carousel_item: true }));
+    id = await make({ media_type: 'CAROUSEL', children: children.join(','), caption: item.caption });
+  } else throw new Error(`noma'lum type: ${item.type}`);
+  const p = await ig(`${me}/media_publish`, { creation_id: id });
+  if (!p?.id) throw new Error('e\'lon qilinmadi');
+  return { published: p.id };
+}
+// Vaqti kelgan (oxirgi 6 soat ichidagi) postlarni joylaydi. Har 10 daqiqada chaqiriladi.
+app.get('/api/cron/ig', async (req, res) => {
+  if (!cronAuth(req)) return res.status(403).json({ error: 'ruxsat yo\'q' });
+  const now = Date.now();
+  const results = [];
+  for (const item of readJson('ig-schedule.json', [])) {
+    const due = Date.parse(`${String(item.at).replace(' ', 'T')}:00+05:00`);
+    if (!(due <= now && now - due < 6 * 3600e3)) continue;
+    const k = `${item.at}|${item.file || item.files?.[0]}`;
+    if (igBusy.has(k)) continue;
+    igBusy.add(k);
+    try { results.push({ at: item.at, ...(await igPublish(item)) }); }
+    catch (e) { igBusy.delete(k); results.push({ at: item.at, error: e.message }); }
+  }
+  if (results.length) log('📸 ig cron:', JSON.stringify(results));
+  res.json({ results });
+});
+
 app.post('/webhook/instagram', async (req, res) => {
   if (!validMetaSignature(req)) {
     log('⛔ IG webhook: imzo noto\'g\'ri — rad etildi');
@@ -1568,4 +1626,7 @@ function startScheduler() {
   };
   setInterval(tick, 20000);
   tick();
+  const igTick = () => fetch(`http://127.0.0.1:${PORT}/api/cron/ig`, { headers: { 'user-agent': 'vercel-cron/internal' } }).catch((e) => log('❌ ig cron', e.message));
+  setInterval(igTick, 5 * 60000);
+  igTick();
 }
