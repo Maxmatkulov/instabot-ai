@@ -1,9 +1,6 @@
 name: kunlik-cron
-# vercel.json'dagi cron'lar o'rniga. Toshkent 07:30 (UTC 02:30) — morning, 18:00 (UTC 13:00) — evening.
+# Faqat qo'lda (zaxira): 07:30 va 18:00 postlarini server ichki rejalashtirgichi yuboradi (ikki marta chiqmasin).
 on:
-  schedule:
-    - cron: '30 2 * * *'
-    - cron: '0 13 * * *'
   workflow_dispatch:
     inputs:
       job:
@@ -16,11 +13,7 @@ jobs:
       - name: Cron chaqirish
         env:
           BOT_URL: ${{ vars.BOT_URL }}
-          CRON_SCHEDULE: ${{ github.event.schedule }}
           IN_JOB: ${{ github.event.inputs.job }}
         run: |
           if [ -z "$BOT_URL" ]; then echo "BOT_URL o'zgaruvchisi yo'q"; exit 1; fi
-          case "$CRON_SCHEDULE" in
-            "30 2 * * *") JOB=morning;; "0 13 * * *") JOB=evening;; *) JOB="$IN_JOB";;
-          esac
-          curl -fsS -A "vercel-cron/1.0" --max-time 300 --retry 3 --retry-delay 20 "${BOT_URL%/}/api/cron/$JOB"
+          curl -fsS -A "vercel-cron/manual" --max-time 300 --retry 3 --retry-delay 20 "${BOT_URL%/}/api/cron/$IN_JOB"

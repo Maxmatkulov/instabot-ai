@@ -1326,8 +1326,12 @@ app.get('/api/cron/channel-video', async (req, res) => {
 const tashkentToday = () => new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
 const cronAuth = (req) => String(req.headers['user-agent'] || '').includes('vercel-cron') || req.query.key === (env('BACKFILL_KEY') || VERIFY_TOKEN);
 const cronDone = new Set();
+// Ertalabki va kechki postni faqat ichki rejalashtirgich yuboradi. Tashqi cron (Vercel, GitHub) "vercel-cron/1.0" bilan
+// keladi: alohida nusxada yoki kechikib ishga tushib, kanalga ikkinchi marta chiqarib yuborardi.
+const externalCron = (req) => String(req.headers['user-agent'] || '') === 'vercel-cron/1.0';
 app.get('/api/cron/evening', async (req, res) => {
   if (!cronAuth(req)) return res.status(403).json({ error: 'ruxsat yo\'q' });
+  if (externalCron(req)) return res.json({ skipped: 'ichki rejalashtirgich yuboradi' });
   const today = req.query.date || tashkentToday();
   let sched = {};
   try { sched = JSON.parse(fs.readFileSync(path.join(__dirname, 'public', 'schedule.json'), 'utf8')); } catch {}
@@ -1364,6 +1368,7 @@ app.get('/api/cron/tarix', async (req, res) => {
 });
 app.get('/api/cron/morning', async (req, res) => {
   if (!cronAuth(req)) return res.status(403).json({ error: 'ruxsat yo\'q' });
+  if (externalCron(req)) return res.json({ skipped: 'ichki rejalashtirgich yuboradi' });
   const today = req.query.date || tashkentToday();
   const dir = path.join(__dirname, 'public', 'news', today);
   const out = { today };
