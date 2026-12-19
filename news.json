@@ -1,7 +1,48 @@
-{"date":"2026-12-18","items":[
-{"title":"Anthropic biologiyada minglab gipoteza topdi","body":"Anthropic'ning Claude agentlari taxminan ikki oyda biologiya bo'yicha o'n minglab taxminiy kashfiyot yaratdi. Yuzlablari tashqi olimlarga topshiriladi, katalog Claude Conjectures nomi bilan ochiq e'lon qilindi. Kompaniya shu yo'nalishga $100 mln grant ajratdi.","source":"Fortune","viz":"stat","big":"$100M","cap":"olimlar uchun grant jamg'armasi"},
-{"title":"Google Gemini Titanium 140 ta zaiflik topdi","body":"Google Chrome jamoasi yangi kiberhimoya modeli yordamida avval noma'lum 140 ta zaiflikni aniqladi. Model hozircha faqat tekshirilgan hamkorlar uchun ochiq.","source":"Google blogi, The Neuron orqali","viz":"stat","big":"140","cap":"yangi topilgan zaiflik"},
-{"title":"OpenAI birinchi jamoat foydasi hisobotini e'lon qildi","body":"Hisobotga ko'ra, ChatGPT'dan haftasiga 1,2 mlrddan ortiq foydalanuvchi foydalanadi, ularning 90% dan ko'pi bepul tarifda. Har hafta 300 mlndan ortiq sog'liq savoli beriladi.","source":"OpenAI, Sulat orqali","viz":"stat","big":"1,2 mlrd","cap":"haftalik foydalanuvchi"},
-{"title":"Nvidia aksiyasi bir kunda 12% ga sakradi","body":"Nvidia aksiyasi 17 dekabrda taxminan 12% ko'tarilib, $137 atrofida yopildi. AMD 11,6%, Broadcom 7,9% o'sdi. Sabab: AI chip talabi va Anthropic'ning Nvidia chiplari uchun qarz izlayotgani haqidagi xabarlar.","source":"Motley Fool","viz":"stat","big":"+12%","cap":"Nvidia aksiyasi bir kunda"},
-{"title":"Google maktablarda AI'ni o'chirishga ruxsat beradi","body":"Bolalar maxfiyligi bo'yicha $1 mlrdlik FTC kelishuvidan so'ng Google maktablarga Qidiruvdagi AI'ni o'chirish imkonini beradi. Boshqaruv vositalari kelgusi oylarda chiqadi, kelishuv sud tasdig'ini kutmoqda.","source":"TechCrunch","viz":"chat","lines":["Google FTC bilan $1 mlrd'ga kelishdi","Maktablar Qidiruvdagi AI'ni o'chira oladi","Sud tasdig'i hali kutilmoqda"]}
-]}
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "title": "Mistral ochiq vaznli 5-avlod modellarini chiqardi",
+   "body": "Mistral Nvidia bilan birga Nano va Flash modellarini ochiq vaznlar bilan e'lon qildi. Nano 95 mlrd parametrdan 7 mlrdini, Flash 422 mlrddan 24 mlrdini faol ishlatadi. Ikkalasi 1 mln tokenli kontekstni qo'llaydi.",
+   "source": "Mistral, AI Weekly orqali",
+   "viz": "stat",
+   "big": "422 mlrd",
+   "cap": "Flash modelining umumiy parametrlari soni"
+  },
+  {
+   "title": "Anthropic Nvidia chiplari uchun 17 mlrd dollar qarz so'ramoqda",
+   "body": "Semafor yozishicha, Anthropic Nvidia chiplarini sotib olish uchun Uoll-strit kreditorlaridan 17 mlrd dollar qarz olish bo'yicha muzokara olib bormoqda. Bu hisobot 17 dekabrda chiqqan. Kompaniya tafsilotlarni tasdiqlamagan.",
+   "source": "Semafor, The Neuron orqali",
+   "viz": "stat",
+   "big": "$17 mlrd",
+   "cap": "Chip xaridi uchun muzokara qilinayotgan qarz"
+  },
+  {
+   "title": "Nvidia Xitoyga chip jo'natishni to'xtatgani aytilmoqda",
+   "body": "Xabarlarga ko'ra, Nvidia AQSh qoidalariga mos bir necha chipni Xitoyga jo'natishni to'xtatgan. Nvidia buni tasdiqlamagan.",
+   "source": "Reuters, The Citing Company orqali",
+   "viz": "stat",
+   "big": "$11 mlrd",
+   "cap": "Xitoydan chorak daromadi (okt. holatiga)"
+  },
+  {
+   "title": "TSMC va Micron AQShda yangi zavodlar quradi",
+   "body": "TSMC Texasda 2 nanometrli texnologiyali 22,6 mlrd dollarlik zavod quradi. Micron esa Nyu-Yorkda 25 mlrd dollarlik ilg'or qadoqlash markazini quradi, HBM xotira ishlab chiqarish 2031 yilda boshlanadi.",
+   "source": "TSMC va Micron, Distill orqali",
+   "viz": "chat",
+   "lines": [
+    "TSMC: Texas, 2 nm, $22,6 mlrd",
+    "Micron: Nyu-York, $25 mlrd",
+    "HBM xotira: 2031 yilda"
+   ]
+  },
+  {
+   "title": "Claude'da ovozli diktovka 60 tilga kengaydi",
+   "body": "Anthropic Claude Quick Write va jonli tarjima beta versiyalarini ishga tushirdi. Diktovka qo'llaydigan tillar soni 23 tadan 60 taga yetdi.",
+   "source": "CNBC, AI Weekly orqali",
+   "viz": "stat",
+   "big": "23 → 60",
+   "cap": "Ovozli diktovka qo'llaydigan tillar soni"
+  }
+ ]
+}

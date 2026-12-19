@@ -1,0 +1,16 @@
+🗞 <b>Bugungi yangiliklar | 19 dekabr</b>
+
+<b>Mistral oçiq vaznli 5-avlod modellarini çiqardi.</b> Mistral Nano va Flash oçiq vaznli modellarini çiqardi. Flash 422 mlrd parametrli, 1 mln tokenli kontekstni qöllaydi. <i>(Mistral, AI Weekly orqali)</i>
+
+<b>Anthropic Nvidia çiplari uçun 17 mlrd dollar qarz söramoqda.</b> Semafor yozişiça, Anthropic Nvidia çiplari uçun Uoll-strit kreditorlaridan 17 mlrd dollar qarz söramoqda. <i>(Semafor, The Neuron orqali)</i>
+
+<b>Nvidia Xitoyga çip jönatişni töxtatgani aytilmoqda.</b> Xabarlarga köra, Nvidia eksport qoidalariga mos ayrim çiplarni Xitoyga jönatişni töxtatgan. Nvidia tasdiqlamagan. <i>(Reuters, The Citing Company orqali)</i>
+
+<b>TSMC va Micron AQŞda yangi zavodlar quradi.</b> TSMC Texasda 22,6 mlrd dollarlik 2 nm zavod, Micron Nyu-Yorkda 25 mlrd dollarlik qadoqlaş markazi quradi. <i>(TSMC va Micron, Distill orqali)</i>
+
+<b>Claude'da ovozli diktovka 60 tilga kengaydi.</b> Claude Quick Write'da ovozli diktovka 23 tadan 60 ta tilga kengaydi. <i>(CNBC, AI Weekly orqali)</i>
+
+👉 Yangiliklarni biz bilan kuzatib boring va obuna bo'lib qo'ying.
+
+📢 Telegram: https://t.me/mashrabbekmaxmatkulov
+📸 Instagram: https://instagram.com/mashrabbek.maxmatkulov
