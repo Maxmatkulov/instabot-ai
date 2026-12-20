@@ -1,12 +1,12 @@
 🗞 <b>Bugungi yangiliklar | 20 dekabr</b>
 
-<b>Anthropic keyingi Opus'ni LLM pretraining tadqiqotidan tösadi.</b> Keyingi Opus pretraining böyiça işlarga yordam bermaydi, foydalanuvçilar eski modelga ötişi mumkin. Anthropic qarorning maşhur bölmasligini özi tan oldi. <i>(TechCrunch)</i>
+<b>Anthropic keyingi Opus'ni LLM pretraining tadqiqotidan tösadi.</b> Keyingi Opus pretraining böyiça işlarga yordam bermaydi, foydalanuvçilar eski modelga ötişi mumkin. <i>(TechCrunch)</i>
 
 <b>Google Gemini Helium modelini çiqardi.</b> Kod yoziş xarajati 30 foizgaça past. The Decoder'ga köra, eng yuqori fikrlaş rejimida u Claude Opus 5.5 darajasida, narxi taxminan uç baravar arzon. <i>(CNBC, The Decoder)</i>
 
-<b>Microsoft kvantga bardoşli şifrlaş muddatini 2027 yil oxiriga surdi.</b> Post-kvant kriptografiyaga ötiş muddati 2029 yildan qisqardi. Sabab sifatida sun'iy intellekt orqali xakerlik xavfi körsatilgan. <i>(CNBC, The Decoder)</i>
+<b>Microsoft kvantga bardoşli şifrlaş muddatini 2027 yil oxiriga surdi.</b> Post-kvant kriptografiyaga ötiş muddati 2029 yildan qisqardi. <i>(CNBC, The Decoder)</i>
 
-<b>Micron yalpi marjasi 86,7 foizga yetdi.</b> Kompaniyaning 2027 yildagi xotira işlab çiqarişi va 2028 yilning yarmi allaqaçon sotilgan. <i>(Tom's Hardware, CNBC)</i>
+<b>Micron yalpi marjasi 86,7 foizga yetdi.</b> 2027 yildagi xotira işlab çiqarişi allaqaçon sotilgan. <i>(Tom's Hardware, CNBC)</i>
 
 👉 Yangiliklarni biz bilan kuzatib boring va obuna bo'lib qo'ying.
 
