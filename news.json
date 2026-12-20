@@ -1,48 +1,40 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "items": [
   {
-   "title": "Mistral ochiq vaznli 5-avlod modellarini chiqardi",
-   "body": "Mistral Nvidia bilan birga Nano va Flash modellarini ochiq vaznlar bilan e'lon qildi. Nano 95 mlrd parametrdan 7 mlrdini, Flash 422 mlrddan 24 mlrdini faol ishlatadi. Ikkalasi 1 mln tokenli kontekstni qo'llaydi.",
-   "source": "Mistral, AI Weekly orqali",
-   "viz": "stat",
-   "big": "422 mlrd",
-   "cap": "Flash modelining umumiy parametrlari soni"
-  },
-  {
-   "title": "Anthropic Nvidia chiplari uchun 17 mlrd dollar qarz so'ramoqda",
-   "body": "Semafor yozishicha, Anthropic Nvidia chiplarini sotib olish uchun Uoll-strit kreditorlaridan 17 mlrd dollar qarz olish bo'yicha muzokara olib bormoqda. Bu hisobot 17 dekabrda chiqqan. Kompaniya tafsilotlarni tasdiqlamagan.",
-   "source": "Semafor, The Neuron orqali",
-   "viz": "stat",
-   "big": "$17 mlrd",
-   "cap": "Chip xaridi uchun muzokara qilinayotgan qarz"
-  },
-  {
-   "title": "Nvidia Xitoyga chip jo'natishni to'xtatgani aytilmoqda",
-   "body": "Xabarlarga ko'ra, Nvidia AQSh qoidalariga mos bir necha chipni Xitoyga jo'natishni to'xtatgan. Nvidia buni tasdiqlamagan.",
-   "source": "Reuters, The Citing Company orqali",
-   "viz": "stat",
-   "big": "$11 mlrd",
-   "cap": "Xitoydan chorak daromadi (okt. holatiga)"
-  },
-  {
-   "title": "TSMC va Micron AQShda yangi zavodlar quradi",
-   "body": "TSMC Texasda 2 nanometrli texnologiyali 22,6 mlrd dollarlik zavod quradi. Micron esa Nyu-Yorkda 25 mlrd dollarlik ilg'or qadoqlash markazini quradi, HBM xotira ishlab chiqarish 2031 yilda boshlanadi.",
-   "source": "TSMC va Micron, Distill orqali",
+   "title": "Anthropic keyingi Opus'ni LLM pretraining tadqiqotidan to'sadi",
+   "body": "Anthropic sun'iy intellekt tadqiqotida Claude'dan foydalanishga yangi cheklovlar e'lon qildi. Keyingi Opus pretraining bo'yicha ishlarga yordam bermaydi, foydalanuvchilar eski modelga o'tishi mumkin. Anthropic bu qaror mashhur bo'lmasligini o'zi tan oldi.",
+   "source": "TechCrunch",
    "viz": "chat",
    "lines": [
-    "TSMC: Texas, 2 nm, $22,6 mlrd",
-    "Micron: Nyu-York, $25 mlrd",
-    "HBM xotira: 2031 yilda"
+    "Keyingi Opus: pretraining tadqiqotiga yo'q",
+    "Fable bo'yicha cheklovlar ham amalda",
+    "Anthropic: \"mashhur bo'lmaydi\""
    ]
   },
   {
-   "title": "Claude'da ovozli diktovka 60 tilga kengaydi",
-   "body": "Anthropic Claude Quick Write va jonli tarjima beta versiyalarini ishga tushirdi. Diktovka qo'llaydigan tillar soni 23 tadan 60 taga yetdi.",
-   "source": "CNBC, AI Weekly orqali",
+   "title": "Google Gemini Helium modelini chiqardi",
+   "body": "Google kundalik ish va agentlar uchun tez Gemini Helium modelini taqdim etdi. CNBC yozishicha, kod yozish xarajati 30 foizgacha past. The Decoder'ga ko'ra, eng yuqori fikrlash rejimida u Claude Opus 5.5 darajasida, narxi taxminan uch baravar arzon.",
+   "source": "CNBC, The Decoder",
    "viz": "stat",
-   "big": "23 → 60",
-   "cap": "Ovozli diktovka qo'llaydigan tillar soni"
+   "big": "30%",
+   "cap": "Kod yozish xarajatidagi tejam (gacha)"
+  },
+  {
+   "title": "Microsoft kvantga bardoshli shifrlash muddatini 2027 yil oxiriga surdi",
+   "body": "Microsoft post-kvant kriptografiyaga o'tish muddatini 2029 yildan 2027 yil oxiriga olib keldi. Sabab sifatida sun'iy intellekt orqali xakerlik xavfi ko'rsatilgan.",
+   "source": "CNBC, The Decoder",
+   "viz": "stat",
+   "big": "2027",
+   "cap": "Post-kvant o'tish muddati (avval 2029)"
+  },
+  {
+   "title": "Micron rekord marja bilan yilni yopdi",
+   "body": "Tom's Hardware yozishicha, Micron yalpi marjasi 86,7 foizga yetdi. Kompaniyaning 2027 yildagi xotira ishlab chiqarishi va 2028 yilning yarmi allaqachon sotilgan. CNBC daromad deyarli uch baravar oshganini yozdi.",
+   "source": "Tom's Hardware, CNBC",
+   "viz": "stat",
+   "big": "86,7%",
+   "cap": "Micron yalpi marjasi"
   }
  ]
 }
