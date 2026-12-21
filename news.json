@@ -1,40 +1,54 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "items": [
   {
-   "title": "Anthropic keyingi Opus'ni LLM pretraining tadqiqotidan to'sadi",
-   "body": "Anthropic sun'iy intellekt tadqiqotida Claude'dan foydalanishga yangi cheklovlar e'lon qildi. Keyingi Opus pretraining bo'yicha ishlarga yordam bermaydi, foydalanuvchilar eski modelga o'tishi mumkin. Anthropic bu qaror mashhur bo'lmasligini o'zi tan oldi.",
-   "source": "TechCrunch",
+   "title": "AQSh Senati sun'iy intellekt chiplari eksportini nazorat qilish paketini ma'qulladi",
+   "body": "TNW yozishicha, Senat paketni yakshanba kuni ertalab bir ovozdan o'tkazdi. Endi hujjat Vakillar palatasiga yuboriladi, ovoz berish dushanba kuni bo'lishi mumkin.",
+   "source": "TNW orqali",
    "viz": "chat",
    "lines": [
-    "Keyingi Opus: pretraining tadqiqotiga yo'q",
-    "Fable bo'yicha cheklovlar ham amalda",
-    "Anthropic: \"mashhur bo'lmaydi\""
+    "Senat: paket bir ovozdan o'tdi",
+    "Navbat Vakillar palatasida",
+    "Ovoz berish dushanba kuni mumkin"
    ]
   },
   {
-   "title": "Google Gemini Helium modelini chiqardi",
-   "body": "Google kundalik ish va agentlar uchun tez Gemini Helium modelini taqdim etdi. CNBC yozishicha, kod yozish xarajati 30 foizgacha past. The Decoder'ga ko'ra, eng yuqori fikrlash rejimida u Claude Opus 5.5 darajasida, narxi taxminan uch baravar arzon.",
-   "source": "CNBC, The Decoder",
+   "title": "Anthropic bozor qiymati 2 trillion dollardan oshdi",
+   "body": "TNW'ga ko'ra, Anthropic aksiyalari juma kuni birinchi marta 2 trillion dollardan yuqori qiymatda yopildi. Kompaniya dushanba kuni Nasdaq 100 indeksiga qo'shiladi.",
+   "source": "TNW orqali",
    "viz": "stat",
-   "big": "30%",
-   "cap": "Kod yozish xarajatidagi tejam (gacha)"
+   "big": "$2 trln",
+   "cap": "Anthropic bozor qiymati (juma yopilishi)"
   },
   {
-   "title": "Microsoft kvantga bardoshli shifrlash muddatini 2027 yil oxiriga surdi",
-   "body": "Microsoft post-kvant kriptografiyaga o'tish muddatini 2029 yildan 2027 yil oxiriga olib keldi. Sabab sifatida sun'iy intellekt orqali xakerlik xavfi ko'rsatilgan.",
-   "source": "CNBC, The Decoder",
-   "viz": "stat",
-   "big": "2027",
-   "cap": "Post-kvant o'tish muddati (avval 2029)"
+   "title": "OpenAI mashhur matematik gipoteza isbotini e'lon qildi",
+   "body": "OpenAI ichki modeli Birch va Swinnerton-Dyer gipotezasining rang qismi isbotini e'lon qildi. Qo'lyozmalardan biri taxminan 900 sahifa. Mustaqil tekshiruv haqida xabar yo'q, shuning uchun da'vo hali tasdiqlanmagan.",
+   "source": "The Verge, The Decoder (Dev.to orqali)",
+   "viz": "chat",
+   "lines": [
+    "OpenAI: isbot e'lon qilindi",
+    "Bitta qo'lyozma ~900 sahifa",
+    "Mustaqil tekshiruv hali yo'q"
+   ]
   },
   {
-   "title": "Micron rekord marja bilan yilni yopdi",
-   "body": "Tom's Hardware yozishicha, Micron yalpi marjasi 86,7 foizga yetdi. Kompaniyaning 2027 yildagi xotira ishlab chiqarishi va 2028 yilning yarmi allaqachon sotilgan. CNBC daromad deyarli uch baravar oshganini yozdi.",
-   "source": "Tom's Hardware, CNBC",
+   "title": "NVIDIA ixcham kod modeli Cascade-3 ni chiqardi",
+   "body": "NVIDIA Hugging Face'da Cascade-3 modelini e'lon qildi: jami 30 milliard, faol 3 milliard parametr, 1 million tokenli kontekst. Kompaniya ma'lumotiga ko'ra, u bitta H100 yoki H200 grafik protsessoriga sig'adi.",
+   "source": "NVIDIA, AI Weekly orqali",
    "viz": "stat",
-   "big": "86,7%",
-   "cap": "Micron yalpi marjasi"
+   "big": "3 mlrd",
+   "cap": "Faol parametrlar (jami 30 mlrd)"
+  },
+  {
+   "title": "NVIDIA neocloud'lardan mijozlarni tekshirishni so'radi",
+   "body": "CNBC ko'rgan hujjatlarga ko'ra, NVIDIA neocloud kompaniyalaridan AQShning yangi eksport cheklovlari buzilishini xabar qilishni va mijozlarni tekshirib, yozuvlarni topshirishni talab qilmoqda.",
+   "source": "CNBC, AI Weekly orqali",
+   "viz": "chat",
+   "lines": [
+    "NVIDIA: mijozni tekshiring",
+    "Buzilish bo'lsa, xabar bering",
+    "Tekshiruv yozuvlari topshiriladi"
+   ]
   }
  ]
 }
