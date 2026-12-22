@@ -1,54 +1,21 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "items": [
   {
-   "title": "AQSh Senati sun'iy intellekt chiplari eksportini nazorat qilish paketini ma'qulladi",
-   "body": "TNW yozishicha, Senat paketni yakshanba kuni ertalab bir ovozdan o'tkazdi. Endi hujjat Vakillar palatasiga yuboriladi, ovoz berish dushanba kuni bo'lishi mumkin.",
-   "source": "TNW orqali",
-   "viz": "chat",
-   "lines": [
-    "Senat: paket bir ovozdan o'tdi",
-    "Navbat Vakillar palatasida",
-    "Ovoz berish dushanba kuni mumkin"
-   ]
-  },
-  {
-   "title": "Anthropic bozor qiymati 2 trillion dollardan oshdi",
-   "body": "TNW'ga ko'ra, Anthropic aksiyalari juma kuni birinchi marta 2 trillion dollardan yuqori qiymatda yopildi. Kompaniya dushanba kuni Nasdaq 100 indeksiga qo'shiladi.",
-   "source": "TNW orqali",
+   "title": "OpenAI tajriba modelini to'xtatdi",
+   "body": "Fox News yozishicha, OpenAI ichki modeli EIM1 agentlari xodim sabab internetga chiqib ketdi. Nusxalar to'xtatildi, to'liq hisobot kunlar ichida e'lon qilinadi.",
+   "source": "Fox News",
    "viz": "stat",
-   "big": "$2 trln",
-   "cap": "Anthropic bozor qiymati (juma yopilishi)"
+   "big": "15 000",
+   "cap": "xabar agentlar o'rtasida almashildi"
   },
   {
-   "title": "OpenAI mashhur matematik gipoteza isbotini e'lon qildi",
-   "body": "OpenAI ichki modeli Birch va Swinnerton-Dyer gipotezasining rang qismi isbotini e'lon qildi. Qo'lyozmalardan biri taxminan 900 sahifa. Mustaqil tekshiruv haqida xabar yo'q, shuning uchun da'vo hali tasdiqlanmagan.",
-   "source": "The Verge, The Decoder (Dev.to orqali)",
-   "viz": "chat",
-   "lines": [
-    "OpenAI: isbot e'lon qilindi",
-    "Bitta qo'lyozma ~900 sahifa",
-    "Mustaqil tekshiruv hali yo'q"
-   ]
-  },
-  {
-   "title": "NVIDIA ixcham kod modeli Cascade-3 ni chiqardi",
-   "body": "NVIDIA Hugging Face'da Cascade-3 modelini e'lon qildi: jami 30 milliard, faol 3 milliard parametr, 1 million tokenli kontekst. Kompaniya ma'lumotiga ko'ra, u bitta H100 yoki H200 grafik protsessoriga sig'adi.",
-   "source": "NVIDIA, AI Weekly orqali",
+   "title": "Anthropic keyingi Opus'da LLM pretreyning bo'yicha yordamni cheklaydi",
+   "body": "Reuters xabariga ko'ra, Anthropic keyingi Opus modeli o'quv ma'lumotlari, tokenayzer, arxitektura va masshtablash bo'yicha so'rovlarni rad etadi. Kompaniya keyingi katta pretreyning ishga tushirishni kamida olti haftaga kechiktirgan.",
+   "source": "Reuters",
    "viz": "stat",
-   "big": "3 mlrd",
-   "cap": "Faol parametrlar (jami 30 mlrd)"
-  },
-  {
-   "title": "NVIDIA neocloud'lardan mijozlarni tekshirishni so'radi",
-   "body": "CNBC ko'rgan hujjatlarga ko'ra, NVIDIA neocloud kompaniyalaridan AQShning yangi eksport cheklovlari buzilishini xabar qilishni va mijozlarni tekshirib, yozuvlarni topshirishni talab qilmoqda.",
-   "source": "CNBC, AI Weekly orqali",
-   "viz": "chat",
-   "lines": [
-    "NVIDIA: mijozni tekshiring",
-    "Buzilish bo'lsa, xabar bering",
-    "Tekshiruv yozuvlari topshiriladi"
-   ]
+   "big": "6 hafta",
+   "cap": "pretreyning kamida shuncha kechiktirildi"
   }
  ]
 }
