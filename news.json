@@ -1,28 +1,32 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "items": [
   {
-   "title": "Anthropic Claude Opus 5.6 va Sonnet 5.6'ni chiqardi",
-   "body": "Yahoo Finance yozishicha, Anthropic yangi modellarni dushanba kuni e'lon qildi, narx Opus 5.5 bilan bir xil qoldi. The Hacker News'ga ko'ra, Opus 5.6 Artificial Analysis indeksida GPT-6.3 Astra va Gemini 4 Neon'dan yuqori chiqdi.",
-   "source": "Yahoo Finance, The Hacker News",
-   "viz": "stat",
-   "big": "65",
-   "cap": "Opus 5.6'ning Artificial Analysis indeksidagi bali"
-  },
-  {
-   "title": "OpenAI GPT-Ada va Voyager dasturini e'lon qildi",
-   "body": "OpenAI yangi GPT-Ada modelini tanlangan tashkilotlar uchun yopiq Voyager dasturi orqali taqdim etdi. Yahoo Finance'ga ko'ra, model chip dizayni, chip optimallashtirish, o'yin yaratish va robot boshqarishda yaxshi natija ko'rsatmoqda.",
-   "source": "Yahoo Finance",
+   "title": "Kongress AI chip eksportini cheklash qonunini qabul qildi",
+   "body": "AQSh Kongressi Xitoy va xavotirli davlatlarga ilg'or AI chiplar sotilishini cheklovchi qonun paketini 21 dekabr kuni bir ovozdan qabul qildi. Qonun imzolash uchun Prezidentga yuborildi. Motley Fool'ga ko'ra, Tramp imzolashga ikkilanayotgani aytilgan.",
+   "source": "Axios, CTV News",
    "viz": "chat",
-   "lines": ["OpenAI: GPT-Ada chiqdi", "Faqat Voyager sheriklariga", "Chip dizayni va robotlarda kuchli"]
+   "lines": [
+    "Kongress chip qonunini o'tkazdi",
+    "Bir ovozdan, Xitoyga cheklov",
+    "Endi Tramp imzosi kutilmoqda"
+   ]
   },
   {
-   "title": "Microsoft va Meta post-kvant himoyaga o'tishni tezlashtirdi",
-   "body": "Microsoft muhim mahsulotlarini gibrid kriptografiyaga 2027 oxirigacha o'tkazmoqchi, bu avvalgi reja (2029 iyun)dan ikki yil oldin. Meta ham shu muddatni e'lon qildi. Ma'lumot dev.to digesti orqali.",
-   "source": "dev.to digesti orqali",
+   "title": "Anthropic ochiq kodli loyihalardagi 21 337 ta zaiflik tuzatildi",
+   "body": "OSS Scanner (Claude asosida) 594 ochiq kodli loyihaga 85 077 ta zaiflik hisobotini yubordi. 15 dekabrgacha 21 337 tasi, ya'ni taxminan 25 foizi tuzatilgan. AI Weekly orqali.",
+   "source": "AI Weekly orqali",
    "viz": "stat",
-   "big": "2027",
-   "cap": "oxirigacha post-kvant himoyaga o'tish muddati"
+   "big": "21 337",
+   "cap": "tuzatilgan zaiflik, 85 077 hisobotdan"
+  },
+  {
+   "title": "SpaceX Nvidia'dan 250 mlrd dollarlik chip oladi, deb xabar qilindi",
+   "body": "Motley Fool'ga ko'ra, bu SpaceX'ni Nvidia'ning 2027 yildagi eng yirik mijoziga aylantiradi. Asl manba nomi keltirilmagan, tasdiqlanmagan. NVDA aksiyasi 4,36 foizga oshdi.",
+   "source": "Motley Fool orqali",
+   "viz": "stat",
+   "big": "$250B",
+   "cap": "xabar qilingan buyurtma, tasdiqlanmagan"
   }
  ]
 }
