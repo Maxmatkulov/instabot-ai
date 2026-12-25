@@ -1,32 +1,35 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "items": [
   {
-   "title": "Kongress AI chip eksportini cheklash qonunini qabul qildi",
-   "body": "AQSh Kongressi Xitoy va xavotirli davlatlarga ilg'or AI chiplar sotilishini cheklovchi qonun paketini 21 dekabr kuni bir ovozdan qabul qildi. Qonun imzolash uchun Prezidentga yuborildi. Motley Fool'ga ko'ra, Tramp imzolashga ikkilanayotgani aytilgan.",
-   "source": "Axios, CTV News",
+   "title": "Altman AI uchun federal agentlik tuzishni talab qildi",
+   "body": "Sam Altman 23 dekabr kuni postida AI ayrim muhim sohalarda odamdan ustun ekanini yozdi va AI'ni tartibga soluvchi federal agentlik g'oyasini qaytardi. OpenAI o'sish sur'atini o'zi sekinlatganini aytdi.",
+   "source": "Associated Press, News4JAX orqali",
    "viz": "chat",
    "lines": [
-    "Kongress chip qonunini o'tkazdi",
-    "Bir ovozdan, Xitoyga cheklov",
-    "Endi Tramp imzosi kutilmoqda"
+    "Altman: AI ba'zi sohada odamdan ustun",
+    "Federal agentlik tuzish taklif qilindi",
+    "OpenAI o'sish sur'atini sekinlatgan"
    ]
   },
   {
-   "title": "Anthropic ochiq kodli loyihalardagi 21 337 ta zaiflik tuzatildi",
-   "body": "OSS Scanner (Claude asosida) 594 ochiq kodli loyihaga 85 077 ta zaiflik hisobotini yubordi. 15 dekabrgacha 21 337 tasi, ya'ni taxminan 25 foizi tuzatilgan. AI Weekly orqali.",
-   "source": "AI Weekly orqali",
-   "viz": "stat",
-   "big": "21 337",
-   "cap": "tuzatilgan zaiflik, 85 077 hisobotdan"
+   "title": "Nvidia shubhali xaridorlardan chiplarni ijaraga beradi",
+   "body": "Nvidia rahbari Jensen Huang \"No Priors\" podkastida ishonmagan mijozlarga chiplarni sotmasdan, o'z mulki sifatida ijaraga berishini aytdi. Huang: \"Men uni butun umri davomida kuzata olaman.\" Bu Kongress eksport nazorati qonunini qabul qilganidan keyin aytildi.",
+   "source": "Euronews",
+   "viz": "chat",
+   "lines": [
+    "Huang: shubhali mijozga chip sotilmaydi",
+    "Chip Nvidia mulki bo'lib qoladi",
+    "Maqsad: chiplarni umr bo'yi kuzatish"
+   ]
   },
   {
-   "title": "SpaceX Nvidia'dan 250 mlrd dollarlik chip oladi, deb xabar qilindi",
-   "body": "Motley Fool'ga ko'ra, bu SpaceX'ni Nvidia'ning 2027 yildagi eng yirik mijoziga aylantiradi. Asl manba nomi keltirilmagan, tasdiqlanmagan. NVDA aksiyasi 4,36 foizga oshdi.",
-   "source": "Motley Fool orqali",
+   "title": "Tramp Blackwell chiplarini \"15 daqiqada eskiradi\" dedi",
+   "body": "Tramp 23 dekabr kuni Mar-a-Lagoda Nvidia'ning Blackwell chiplari \"15 daqiqada eskiradi\" dedi va Xitoyga chip eksportini cheklovchi qonun \"yirik savdo urushiga olib kelishi mumkin\"ligini aytdi. Qonunni imzolash yoki veto qilish muddati 1 yanvargacha. NVDA aksiyasi haftada 15 foiz oshgan.",
+   "source": "24/7 Wall St.",
    "viz": "stat",
-   "big": "$250B",
-   "cap": "xabar qilingan buyurtma, tasdiqlanmagan"
+   "big": "15%",
+   "cap": "NVDA aksiyasi bir haftada o'sdi"
   }
  ]
 }
