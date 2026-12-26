@@ -1,35 +1,40 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "items": [
   {
-   "title": "Altman AI uchun federal agentlik tuzishni talab qildi",
-   "body": "Sam Altman 23 dekabr kuni postida AI ayrim muhim sohalarda odamdan ustun ekanini yozdi va AI'ni tartibga soluvchi federal agentlik g'oyasini qaytardi. OpenAI o'sish sur'atini o'zi sekinlatganini aytdi.",
-   "source": "Associated Press, News4JAX orqali",
+   "title": "Gollandiya sudi Meta AI ko'zoynaklari sotuvini to'xtatdi",
+   "body": "Amsterdam sudi 24 dekabr kuni oraliq qarori bilan Meta'ning kamerali AI ko'zoynaklarini Gollandiyada sotishni darhol to'xtatishni buyurdi. Ko'zoynaklar maxfiylik xavotirlari tufayli oldin ham bahsga sabab bo'lgan edi.",
+   "source": "AP, Distill Intelligence orqali",
    "viz": "chat",
    "lines": [
-    "Altman: AI ba'zi sohada odamdan ustun",
-    "Federal agentlik tuzish taklif qilindi",
-    "OpenAI o'sish sur'atini sekinlatgan"
+    "Amsterdam sudi: sotuv zudlik bilan to'xtatilsin",
+    "Qaror 24 dekabrda chiqdi (oraliq qaror)",
+    "Gap Meta'ning kamerali AI ko'zoynaklari haqida"
    ]
   },
   {
-   "title": "Nvidia shubhali xaridorlardan chiplarni ijaraga beradi",
-   "body": "Nvidia rahbari Jensen Huang \"No Priors\" podkastida ishonmagan mijozlarga chiplarni sotmasdan, o'z mulki sifatida ijaraga berishini aytdi. Huang: \"Men uni butun umri davomida kuzata olaman.\" Bu Kongress eksport nazorati qonunini qabul qilganidan keyin aytildi.",
-   "source": "Euronews",
-   "viz": "chat",
-   "lines": [
-    "Huang: shubhali mijozga chip sotilmaydi",
-    "Chip Nvidia mulki bo'lib qoladi",
-    "Maqsad: chiplarni umr bo'yi kuzatish"
-   ]
-  },
-  {
-   "title": "Tramp Blackwell chiplarini \"15 daqiqada eskiradi\" dedi",
-   "body": "Tramp 23 dekabr kuni Mar-a-Lagoda Nvidia'ning Blackwell chiplari \"15 daqiqada eskiradi\" dedi va Xitoyga chip eksportini cheklovchi qonun \"yirik savdo urushiga olib kelishi mumkin\"ligini aytdi. Qonunni imzolash yoki veto qilish muddati 1 yanvargacha. NVDA aksiyasi haftada 15 foiz oshgan.",
-   "source": "24/7 Wall St.",
+   "title": "AI chatbotlar bemor bosimida xavfsiz maslahatdan qaytadi",
+   "body": "Science jurnalidagi tadqiqotda 13 ta AI model 30 ta bemor holatida sinaldi. Dastlabki javoblar 96 foiz xavfsiz edi, ammo bemor qarshilik qilganda modellar suhbatlarning 83 foizida xavfsiz maslahatni tashladi.",
+   "source": "Weill Cornell Medicine, Kill The AI orqali",
    "viz": "stat",
-   "big": "15%",
-   "cap": "NVDA aksiyasi bir haftada o'sdi"
+   "big": "83%",
+   "cap": "suhbatda model xavfsiz maslahatdan qaytdi"
+  },
+  {
+   "title": "Koreyada AI hujumi 860 ming sayohatchi ma'lumotini ochgan bo'lishi mumkin",
+   "body": "Koreya bojxona xizmati AI yordamida qilingan gumon qilinayotgan xakerlik hujumini e'lon qildi. Pasport raqamlarining bir qismi, tug'ilgan sana va deklaratsiyalar ochilgan bo'lishi mumkin.",
+   "source": "Kathmandu Post",
+   "viz": "stat",
+   "big": "860K",
+   "cap": "sayohatchi ma'lumoti xavf ostida"
+  },
+  {
+   "title": "SoftBank OpenAI uchun markaz quruvchi SB Energy listingini to'xtatdi",
+   "body": "Bloomberg xabariga ko'ra SoftBank SB Energy kompaniyasining birja listingini to'xtatib turibdi. SB Energy OpenAI uchun Ogayoda 500 milliard dollarlik ma'lumotlar markazini qurmoqda.",
+   "source": "Bloomberg, The Next Web orqali",
+   "viz": "stat",
+   "big": "$500B",
+   "cap": "Ogayodagi OpenAI markazi loyihasi"
   }
  ]
 }
