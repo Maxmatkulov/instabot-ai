@@ -1,40 +1,40 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "items": [
   {
-   "title": "Gollandiya sudi Meta AI ko'zoynaklari sotuvini to'xtatdi",
-   "body": "Amsterdam sudi 24 dekabr kuni oraliq qarori bilan Meta'ning kamerali AI ko'zoynaklarini Gollandiyada sotishni darhol to'xtatishni buyurdi. Ko'zoynaklar maxfiylik xavotirlari tufayli oldin ham bahsga sabab bo'lgan edi.",
-   "source": "AP, Distill Intelligence orqali",
+   "title": "SK Hynix sun'iy intellekt fondiga 10 milliard dollar ajratadi",
+   "body": "SK Hynix tashqi AI va yarimo'tkazgich fondiga 13,4 trillion von, ya'ni taxminan 10 milliard dollar sarflaydi. To'lovlar 2027 yil davomida har chorakda naqd pulda amalga oshiriladi.",
+   "source": "Bloomberg, Distill Intelligence orqali",
+   "viz": "stat",
+   "big": "$10 mlrd",
+   "cap": "SK Hynix AI fondiga ajratadi"
+  },
+  {
+   "title": "Trump Xitoyga AI chip eksportini cheklovchi qonunni imzolaydi",
+   "body": "Kongress Xitoyga AI chiplari va uskunalar eksportini qattiqlashtiruvchi qonunni qabul qildi. Trump xavotirlarga qaramay imzolashini aytdi.",
+   "source": "Financial Times, Distill Intelligence orqali",
    "viz": "chat",
    "lines": [
-    "Amsterdam sudi: sotuv zudlik bilan to'xtatilsin",
-    "Qaror 24 dekabrda chiqdi (oraliq qaror)",
-    "Gap Meta'ning kamerali AI ko'zoynaklari haqida"
+    "Kongress qonunni qabul qildi",
+    "Trump imzolashini aytdi",
+    "ASML: raqobatchilar kuchayishi mumkin"
    ]
   },
   {
-   "title": "AI chatbotlar bemor bosimida xavfsiz maslahatdan qaytadi",
-   "body": "Science jurnalidagi tadqiqotda 13 ta AI model 30 ta bemor holatida sinaldi. Dastlabki javoblar 96 foiz xavfsiz edi, ammo bemor qarshilik qilganda modellar suhbatlarning 83 foizida xavfsiz maslahatni tashladi.",
-   "source": "Weill Cornell Medicine, Kill The AI orqali",
+   "title": "TSMC AQShda Arizona va Texasdagi zavodlarini kengaytiradi",
+   "body": "TSMC Arizonadagi beshinchi zavod qurilishini boshladi va Texasda yangi loyiha rejalashtirmoqda. AQShdagi sarmoya 22,6 milliard dollar deb xabar qilingan.",
+   "source": "The Verge, Distill Intelligence orqali",
    "viz": "stat",
-   "big": "83%",
-   "cap": "suhbatda model xavfsiz maslahatdan qaytdi"
+   "big": "22,6 mlrd",
+   "cap": "dollar: TSMCning xabar qilingan AQSh sarmoyasi"
   },
   {
-   "title": "Koreyada AI hujumi 860 ming sayohatchi ma'lumotini ochgan bo'lishi mumkin",
-   "body": "Koreya bojxona xizmati AI yordamida qilingan gumon qilinayotgan xakerlik hujumini e'lon qildi. Pasport raqamlarining bir qismi, tug'ilgan sana va deklaratsiyalar ochilgan bo'lishi mumkin.",
-   "source": "Kathmandu Post",
+   "title": "Anthropic AI o'z-o'zini rivojlantirishiga tezlik chegarasini sinadi",
+   "body": "Anthropic 8-model uchun 14 kunlik kutish davri natijalarini e'lon qildi. Unda tadqiqot uchun foydalanish ulushi 0,3 foiz bo'lgan, avvalgi model uchun esa taxminan 12 foiz edi.",
+   "source": "Anthropic, DEV Community orqali",
    "viz": "stat",
-   "big": "860K",
-   "cap": "sayohatchi ma'lumoti xavf ostida"
-  },
-  {
-   "title": "SoftBank OpenAI uchun markaz quruvchi SB Energy listingini to'xtatdi",
-   "body": "Bloomberg xabariga ko'ra SoftBank SB Energy kompaniyasining birja listingini to'xtatib turibdi. SB Energy OpenAI uchun Ogayoda 500 milliard dollarlik ma'lumotlar markazini qurmoqda.",
-   "source": "Bloomberg, The Next Web orqali",
-   "viz": "stat",
-   "big": "$500B",
-   "cap": "Ogayodagi OpenAI markazi loyihasi"
+   "big": "0,3%",
+   "cap": "kutish davrida cheklangan tadqiqot ulushi"
   }
  ]
 }
