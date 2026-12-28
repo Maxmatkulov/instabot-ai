@@ -1,40 +1,37 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "items": [
   {
-   "title": "SK Hynix sun'iy intellekt fondiga 10 milliard dollar ajratadi",
-   "body": "SK Hynix tashqi AI va yarimo'tkazgich fondiga 13,4 trillion von, ya'ni taxminan 10 milliard dollar sarflaydi. To'lovlar 2027 yil davomida har chorakda naqd pulda amalga oshiriladi.",
-   "source": "Bloomberg, Distill Intelligence orqali",
+   "title": "Anthropic Claude Opus 5.6 va Sonnet 5.6 ni chiqardi",
+   "body": "Narxlar 5.5 versiyadagi darajada qoldi. AutomationBench 1.5 testida Opus 5.6 63% natija ko'rsatdi, Opus 5.5 esa 27% olgan edi. Sonnet 5.6 bepul foydalanuvchilar uchun standart model bo'ldi.",
+   "source": "VentureBeat, MarketingProfs orqali",
    "viz": "stat",
-   "big": "$10 mlrd",
-   "cap": "SK Hynix AI fondiga ajratadi"
+   "big": "63%",
+   "cap": "AutomationBench 1.5: Opus 5.5 da 27% edi"
   },
   {
-   "title": "Trump Xitoyga AI chip eksportini cheklovchi qonunni imzolaydi",
-   "body": "Kongress Xitoyga AI chiplari va uskunalar eksportini qattiqlashtiruvchi qonunni qabul qildi. Trump xavotirlarga qaramay imzolashini aytdi.",
-   "source": "Financial Times, Distill Intelligence orqali",
-   "viz": "chat",
-   "lines": [
-    "Kongress qonunni qabul qildi",
-    "Trump imzolashini aytdi",
-    "ASML: raqobatchilar kuchayishi mumkin"
-   ]
+   "title": "Google Gemini Helium: kamroq token, arzonroq narx",
+   "body": "Google yangi Gemini Helium modelini taqdim etdi. Standart rejimda chiqish tokenlari 40% dan ko'proq kamayadi, kontekst 1 million token. Narx: 1 million kirish tokeni uchun 1,50 dollar, chiqish uchun 7,50 dollar.",
+   "source": "Google blogi, MarketingProfs orqali",
+   "viz": "stat",
+   "big": "40%+",
+   "cap": "chiqish tokenlari kamaydi"
   },
   {
-   "title": "TSMC AQShda Arizona va Texasdagi zavodlarini kengaytiradi",
-   "body": "TSMC Arizonadagi beshinchi zavod qurilishini boshladi va Texasda yangi loyiha rejalashtirmoqda. AQShdagi sarmoya 22,6 milliard dollar deb xabar qilingan.",
-   "source": "The Verge, Distill Intelligence orqali",
+   "title": "Meta Muse Video 2 ni ishga tushirdi",
+   "body": "Meta 30 soniyagacha, ovozi sinxron video yaratadigan Muse Video 2 va Muse Image 2 modellarini e'lon qildi. Muse Image 2 Advantage+ reklama vositasiga ulanadi, Muse Video 2 esa Ads Creative Studio ichida ishlaydi.",
+   "source": "Meta, MarketingProfs orqali",
    "viz": "stat",
-   "big": "22,6 mlrd",
-   "cap": "dollar: TSMCning xabar qilingan AQSh sarmoyasi"
+   "big": "30 s",
+   "cap": "soniyagacha: Muse Video 2 klipi"
   },
   {
-   "title": "Anthropic AI o'z-o'zini rivojlantirishiga tezlik chegarasini sinadi",
-   "body": "Anthropic 8-model uchun 14 kunlik kutish davri natijalarini e'lon qildi. Unda tadqiqot uchun foydalanish ulushi 0,3 foiz bo'lgan, avvalgi model uchun esa taxminan 12 foiz edi.",
-   "source": "Anthropic, DEV Community orqali",
+   "title": "IT Park rezidentlari xizmat eksportini oshirdi",
+   "body": "IT Park rezidentlari 2026 yil yanvar-sentabrda 623,2 million dollarlik xizmat eksport qildi, bu o'tgan yilga nisbatan 142,3 million dollar ko'p. AI strategiyasi 2030 yilgacha 1,5 milliard dollarlik AI mahsulotlarini maqsad qilgan.",
+   "source": "Daryo",
    "viz": "stat",
-   "big": "0,3%",
-   "cap": "kutish davrida cheklangan tadqiqot ulushi"
+   "big": "$623 mln",
+   "cap": "yanvar-sentabr: IT Park eksporti"
   }
  ]
 }
