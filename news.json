@@ -1,37 +1,6 @@
-{
- "date": "2026-12-28",
- "items": [
-  {
-   "title": "Anthropic Claude Opus 5.6 va Sonnet 5.6 ni chiqardi",
-   "body": "Narxlar 5.5 versiyadagi darajada qoldi. AutomationBench 1.5 testida Opus 5.6 63% natija ko'rsatdi, Opus 5.5 esa 27% olgan edi. Sonnet 5.6 bepul foydalanuvchilar uchun standart model bo'ldi.",
-   "source": "VentureBeat, MarketingProfs orqali",
-   "viz": "stat",
-   "big": "63%",
-   "cap": "AutomationBench 1.5: Opus 5.5 da 27% edi"
-  },
-  {
-   "title": "Google Gemini Helium: kamroq token, arzonroq narx",
-   "body": "Google yangi Gemini Helium modelini taqdim etdi. Standart rejimda chiqish tokenlari 40% dan ko'proq kamayadi, kontekst 1 million token. Narx: 1 million kirish tokeni uchun 1,50 dollar, chiqish uchun 7,50 dollar.",
-   "source": "Google blogi, MarketingProfs orqali",
-   "viz": "stat",
-   "big": "40%+",
-   "cap": "chiqish tokenlari kamaydi"
-  },
-  {
-   "title": "Meta Muse Video 2 ni ishga tushirdi",
-   "body": "Meta 30 soniyagacha, ovozi sinxron video yaratadigan Muse Video 2 va Muse Image 2 modellarini e'lon qildi. Muse Image 2 Advantage+ reklama vositasiga ulanadi, Muse Video 2 esa Ads Creative Studio ichida ishlaydi.",
-   "source": "Meta, MarketingProfs orqali",
-   "viz": "stat",
-   "big": "30 s",
-   "cap": "soniyagacha: Muse Video 2 klipi"
-  },
-  {
-   "title": "IT Park rezidentlari xizmat eksportini oshirdi",
-   "body": "IT Park rezidentlari 2026 yil yanvar-sentabrda 623,2 million dollarlik xizmat eksport qildi, bu o'tgan yilga nisbatan 142,3 million dollar ko'p. AI strategiyasi 2030 yilgacha 1,5 milliard dollarlik AI mahsulotlarini maqsad qilgan.",
-   "source": "Daryo",
-   "viz": "stat",
-   "big": "$623 mln",
-   "cap": "yanvar-sentabr: IT Park eksporti"
-  }
- ]
-}
+{"date":"2026-12-29","items":[
+{"title":"Google Gemini'da shifrni buzish taqiqlandi","body":"Google DeepMind Gemini modellari uchun keng qo'llanadigan kriptografiyani buzishga qarshi cheklovlarni joriy qila boshladi. Anthropic bunday cheklovni 8 dekabrda, OpenAI 17 dekabrda kiritgan edi. Himoyaviy kiberxavfsizlik ishlari davom etadi.","source":"Yahoo Finance","viz":"stat","big":"3 ta","cap":"Google, Anthropic va OpenAI cheklov kiritdi"},
+{"title":"Nvidia o'z AI modellarini kuchaytirmoqchi","body":"Jensen Huang 22 dekabrda No Priors podkastida Nvidia eng kuchli modellarni o'zi ishlab chiqishni istashini aytdi. Bepul Nemotron oilasining to'rtinchi avlodi 2027 yil boshida kutilmoqda. Nvidia daromadining 36% uchta mijozga to'g'ri keladi.","source":"Universe Magazine","viz":"stat","big":"36%","cap":"daromad uchta mijozdan keladi"},
+{"title":"Microsoft yangi OpenAI va Anthropic modellarini qo'shdi","body":"Microsoft GPT-6.3 Astra, Claude Opus 5.6 va Sonnet 5.6 ni Foundry, GitHub Copilot va Microsoft Copilot'ga integratsiya qildi. Word, Excel va PowerPoint'da ular Copilot orqali bosqichma-bosqich ochiladi.","source":"Dataconomy","viz":"chat","lines":["GPT-6.3 Astra Copilot'da","Claude Opus 5.6 va Sonnet 5.6","Word, Excel, PowerPoint'ga bosqichma-bosqich"]},
+{"title":"AQSh chip eksporti qonuni kuchga kiradi","body":"Tramp Export Controls Modernization Act 2026 qonunini imzolamaydi, lekin u o'z-o'zidan qonunga aylanadi. Qonun chiplar joylashuvini tekshirish va Xitoyga Blackwell chiplarini sotishni taqiqlashni nazarda tutadi. Ikkala palatada ham bir ovozdan o'tgan.","source":"CNBC, Carly orqali","viz":"chat","lines":["Chiplar joylashuvi tekshiriladi","Xitoyga Blackwell sotilmaydi","Kongress bir ovozdan qo'llagan"]}
+]}
