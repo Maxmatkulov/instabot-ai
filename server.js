@@ -191,6 +191,7 @@ const needsFollow = (rule) => env('FOLLOW_CHECK', 'on') !== 'off' && rule.follow
 
 const ready = (rule) => (rule.waitlist ? `"${rule.title}" ochiq.` : `"${rule.title}" tayyor.`);
 const dmText = (rule) =>
+  rule.dm ? rule.dm :
   `Salom! 👋 ${ready(rule)}\n\n` +
   `Olish uchun Telegram botga o'ting, u darhol yuboradi 👇\n${botLink(rule.keyword)}`;
 
