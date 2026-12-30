@@ -1,6 +1,29 @@
-{"date":"2026-12-29","items":[
-{"title":"Google Gemini'da shifrni buzish taqiqlandi","body":"Google DeepMind Gemini modellari uchun keng qo'llanadigan kriptografiyani buzishga qarshi cheklovlarni joriy qila boshladi. Anthropic bunday cheklovni 8 dekabrda, OpenAI 17 dekabrda kiritgan edi. Himoyaviy kiberxavfsizlik ishlari davom etadi.","source":"Yahoo Finance","viz":"stat","big":"3 ta","cap":"Google, Anthropic va OpenAI cheklov kiritdi"},
-{"title":"Nvidia o'z AI modellarini kuchaytirmoqchi","body":"Jensen Huang 22 dekabrda No Priors podkastida Nvidia eng kuchli modellarni o'zi ishlab chiqishni istashini aytdi. Bepul Nemotron oilasining to'rtinchi avlodi 2027 yil boshida kutilmoqda. Nvidia daromadining 36% uchta mijozga to'g'ri keladi.","source":"Universe Magazine","viz":"stat","big":"36%","cap":"daromad uchta mijozdan keladi"},
-{"title":"Microsoft yangi OpenAI va Anthropic modellarini qo'shdi","body":"Microsoft GPT-6.3 Astra, Claude Opus 5.6 va Sonnet 5.6 ni Foundry, GitHub Copilot va Microsoft Copilot'ga integratsiya qildi. Word, Excel va PowerPoint'da ular Copilot orqali bosqichma-bosqich ochiladi.","source":"Dataconomy","viz":"chat","lines":["GPT-6.3 Astra Copilot'da","Claude Opus 5.6 va Sonnet 5.6","Word, Excel, PowerPoint'ga bosqichma-bosqich"]},
-{"title":"AQSh chip eksporti qonuni kuchga kiradi","body":"Tramp Export Controls Modernization Act 2026 qonunini imzolamaydi, lekin u o'z-o'zidan qonunga aylanadi. Qonun chiplar joylashuvini tekshirish va Xitoyga Blackwell chiplarini sotishni taqiqlashni nazarda tutadi. Ikkala palatada ham bir ovozdan o'tgan.","source":"CNBC, Carly orqali","viz":"chat","lines":["Chiplar joylashuvi tekshiriladi","Xitoyga Blackwell sotilmaydi","Kongress bir ovozdan qo'llagan"]}
-]}
+{
+"date": "2026-12-30",
+"items": [
+{
+"title": "Google Gemini 4 kodi o'g'irlandi",
+"body": "Google 29 dekabrda xaker Gemini 4 Hydrogen va Gemini 4 Carbon modellarining kodini o'g'irlaganini tasdiqladi. Hujum 24-25 dekabrda xodim hisobi orqali alohida bulutli sinov muhitiga kirish bilan bo'lgan. Google foydalanuvchi ma'lumotlariga kirilmaganini aytdi.",
+"source": "The New York Times, aienews.org orqali",
+"viz": "stat",
+"big": "2 ta",
+"cap": "o'g'irlangan Gemini 4 modeli kodi"
+},
+{
+"title": "Anthropic Claude Desktop'dagi sinovni to'xtatdi",
+"body": "Anthropic Claude Desktop'dagi qurilma ma'lumotlarini yig'uvchi \"Umber Finch\" modulini olib tashladi va yig'ilgan ma'lumotlarni o'chirayotganini aytdi. Sinovga foydalanuvchilarning 10 foizidan kami kiritilgan.",
+"source": "The Verge, aienews.org orqali",
+"viz": "stat",
+"big": "<10%",
+"cap": "sinovga kiritilgan foydalanuvchilar ulushi"
+},
+{
+"title": "Banklar shifr almashtirishga ulgurmayapti",
+"body": "Anthropic va OpenAI 5 dekabrda ba'zi internet shifrlarida matematik zaiflik topilganini ma'lum qildi. Yevropadagi 85 ta bankdan atigi 8 foizida kvantdan keyingi shifrga o'tish rejasi ishlamoqda.",
+"source": "PYMNTS",
+"viz": "stat",
+"big": "8%",
+"cap": "85 ta Yevropa bankidan reja ishlayotganlari"
+}
+]
+}
