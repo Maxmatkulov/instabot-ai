@@ -1,29 +1,28 @@
 {
-"date": "2026-12-30",
+"date": "2026-12-31",
 "items": [
 {
-"title": "Google Gemini 4 kodi o'g'irlandi",
-"body": "Google 29 dekabrda xaker Gemini 4 Hydrogen va Gemini 4 Carbon modellarining kodini o'g'irlaganini tasdiqladi. Hujum 24-25 dekabrda xodim hisobi orqali alohida bulutli sinov muhitiga kirish bilan bo'lgan. Google foydalanuvchi ma'lumotlariga kirilmaganini aytdi.",
-"source": "The New York Times, aienews.org orqali",
+"title": "Google 2027 yilda Nvidia darajasida chip ishlab chiqaradi",
+"body": "Reuters 29 dekabrda xabar berishicha, Google 2027 yilda TPU chiplari ishlab chiqarishni Nvidia bilan deyarli tenglashtirishni kutmoqda. Bitta tadqiqot firmasi prognozi: Google 8 million, Nvidia 9,1 million chip. Meta ham Google TPU quvvatini ijaraga olmoqchi, shartlar tasdiqlanmagan.",
+"source": "Reuters, Yahoo Finance orqali",
 "viz": "stat",
-"big": "2 ta",
-"cap": "o'g'irlangan Gemini 4 modeli kodi"
+"big": "8 mln",
+"cap": "2027 yilda Google chip prognozi"
 },
 {
-"title": "Anthropic Claude Desktop'dagi sinovni to'xtatdi",
-"body": "Anthropic Claude Desktop'dagi qurilma ma'lumotlarini yig'uvchi \"Umber Finch\" modulini olib tashladi va yig'ilgan ma'lumotlarni o'chirayotganini aytdi. Sinovga foydalanuvchilarning 10 foizidan kami kiritilgan.",
-"source": "The Verge, aienews.org orqali",
+"title": "Oracle OpenAI chiplari uchun 16 mlrd dollargacha qarz oladi",
+"body": "The Information xabariga ko'ra, Oracle OpenAI uchun chiplar xaridiga 16 milliard dollargacha qarz olmoqda. Broadcom moliyalashtirishning katta qismini ta'minlashga rozi bo'lgan. FT yozishicha, kreditorlar muddatni besh yildan uch yilga qisqartirishni xohlamoqda.",
+"source": "The Information va FT, aiaffairs.com orqali",
 "viz": "stat",
-"big": "<10%",
-"cap": "sinovga kiritilgan foydalanuvchilar ulushi"
+"big": "$16 mlrd",
+"cap": "Oracle'ning OpenAI chiplari uchun qarzi"
 },
 {
-"title": "Banklar shifr almashtirishga ulgurmayapti",
-"body": "Anthropic va OpenAI 5 dekabrda ba'zi internet shifrlarida matematik zaiflik topilganini ma'lum qildi. Yevropadagi 85 ta bankdan atigi 8 foizida kvantdan keyingi shifrga o'tish rejasi ishlamoqda.",
-"source": "PYMNTS",
-"viz": "stat",
-"big": "8%",
-"cap": "85 ta Yevropa bankidan reja ishlayotganlari"
+"title": "AQSh CXMT'ni cheklov ro'yxatidan chiqardi",
+"body": "Pentagon Xitoyning CXMT xotira chiplari kompaniyasini harbiy qora ro'yxatdan olib tashladi, AQSh hukumati ham uni cheklangan kompaniyalar ro'yxatidan chiqardi. Bu CXMT'ni Apple uchun potensial xotira yetkazib beruvchiga aylantiradi.",
+"source": "9to5Mac, headlinesbriefing orqali",
+"viz": "chat",
+"lines": ["Pentagon: CXMT ro'yxatdan chiqdi", "AQSh hukumati ham cheklovni oldi", "Apple uchun yangi yetkazib beruvchi"]
 }
 ]
 }
