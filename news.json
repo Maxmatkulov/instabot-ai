@@ -1,28 +1,40 @@
 {
-"date": "2026-12-31",
-"items": [
-{
-"title": "Google 2027 yilda Nvidia darajasida chip ishlab chiqaradi",
-"body": "Reuters 29 dekabrda xabar berishicha, Google 2027 yilda TPU chiplari ishlab chiqarishni Nvidia bilan deyarli tenglashtirishni kutmoqda. Bitta tadqiqot firmasi prognozi: Google 8 million, Nvidia 9,1 million chip. Meta ham Google TPU quvvatini ijaraga olmoqchi, shartlar tasdiqlanmagan.",
-"source": "Reuters, Yahoo Finance orqali",
-"viz": "stat",
-"big": "8 mln",
-"cap": "2027 yilda Google chip prognozi"
-},
-{
-"title": "Oracle OpenAI chiplari uchun 16 mlrd dollargacha qarz oladi",
-"body": "The Information xabariga ko'ra, Oracle OpenAI uchun chiplar xaridiga 16 milliard dollargacha qarz olmoqda. Broadcom moliyalashtirishning katta qismini ta'minlashga rozi bo'lgan. FT yozishicha, kreditorlar muddatni besh yildan uch yilga qisqartirishni xohlamoqda.",
-"source": "The Information va FT, aiaffairs.com orqali",
-"viz": "stat",
-"big": "$16 mlrd",
-"cap": "Oracle'ning OpenAI chiplari uchun qarzi"
-},
-{
-"title": "AQSh CXMT'ni cheklov ro'yxatidan chiqardi",
-"body": "Pentagon Xitoyning CXMT xotira chiplari kompaniyasini harbiy qora ro'yxatdan olib tashladi, AQSh hukumati ham uni cheklangan kompaniyalar ro'yxatidan chiqardi. Bu CXMT'ni Apple uchun potensial xotira yetkazib beruvchiga aylantiradi.",
-"source": "9to5Mac, headlinesbriefing orqali",
-"viz": "chat",
-"lines": ["Pentagon: CXMT ro'yxatdan chiqdi", "AQSh hukumati ham cheklovni oldi", "Apple uchun yangi yetkazib beruvchi"]
-}
-]
+ "date": "2027-01-01",
+ "items": [
+  {
+   "title": "Nvidia 2026 yilni 28% pasayish bilan yakunladi",
+   "body": "Nvidia aksiyalari 2026 yilda taxminan 28% tushib, bozor qiymatidan 1,3 trln dollar yo'qotdi. Bu 2022 yildan beri eng yomon natija. Shu davrda Philadelphia yarimo'tkazgichlar indeksi esa 31% o'sdi.",
+   "source": "Investing.com (Yahoo Finance)",
+   "viz": "stat",
+   "big": "-28%",
+   "cap": "Nvidia aksiyasi, 2026 yil"
+  },
+  {
+   "title": "Google'dan Gemini 4 kodi o'g'irlandi",
+   "body": "Xakerlar 24-25 dekabr kunlari xodim ma'lumotlari orqali bulutdagi test muhitiga kirib, Gemini 4 Hydrogen va Carbon modellari kodini o'g'irlagan. Anthropic ham muvaffaqiyatsiz hujumlarga uchraganini tasdiqladi.",
+   "source": "BleepingComputer",
+   "viz": "chat",
+   "lines": [
+    "Google: Gemini 4 kodi o'g'irlandi",
+    "Anthropic: hujumlar o'tmadi",
+    "Amodei: xavfsizlik №1 vazifa"
+   ]
+  },
+  {
+   "title": "Google Gemini Helium modelini taqdim etdi",
+   "body": "Google 29 dekabrdagi yangilanishlarida Gemini Helium'ni e'lon qildi: u Gemini Hydrogen darajasidagi natijani 40% dan ko'p kam chiqish tokeni bilan beradi. Shuningdek Nano Banana 3 va Lyria 4 chiqdi.",
+   "source": "afaqs (Google e'lonlari orqali)",
+   "viz": "stat",
+   "big": "40%+",
+   "cap": "kamroq chiqish tokeni"
+  },
+  {
+   "title": "Oracle OpenAI chiplari uchun qarz olmoqda",
+   "body": "Oracle, OpenAI va Broadcom bilan ishlab chiqilgan Jalapeño chiplari uchun 15,7-16 mlrd dollargacha qarz olmoqda. Xabarlarga ko'ra, kreditorlar muddatni 5 yildan 3 yilga qisqartirishni istayapti.",
+   "source": "aiaffairs.com orqali (The Information, FT)",
+   "viz": "stat",
+   "big": "$16 mlrd",
+   "cap": "Oracle qarzi, OpenAI chiplari uchun"
+  }
+ ]
 }
