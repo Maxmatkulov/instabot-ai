@@ -1,40 +1,36 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "items": [
   {
-   "title": "Nvidia 2026 yilni 28% pasayish bilan yakunladi",
-   "body": "Nvidia aksiyalari 2026 yilda taxminan 28% tushib, bozor qiymatidan 1,3 trln dollar yo'qotdi. Bu 2022 yildan beri eng yomon natija. Shu davrda Philadelphia yarimo'tkazgichlar indeksi esa 31% o'sdi.",
-   "source": "Investing.com (Yahoo Finance)",
+   "title": "SK hynix HBM4E xotirasini ommaviy ishlab chiqarishni boshladi",
+   "body": "Janubiy Koreya kompaniyasi 8 qatlamli, 32 GB hajmli HBM4E xotira stegini ommaviy ishlab chiqarishga o'tkazdi. Bu sun'iy intellekt chiplari uchun mo'ljallangan keyingi avlod xotirasi.",
+   "source": "Korea JoongAng Daily, StorageReview",
    "viz": "stat",
-   "big": "-28%",
-   "cap": "Nvidia aksiyasi, 2026 yil"
+   "big": "32 GB",
+   "cap": "HBM4E stegi, 8 qatlam"
   },
   {
-   "title": "Google'dan Gemini 4 kodi o'g'irlandi",
-   "body": "Xakerlar 24-25 dekabr kunlari xodim ma'lumotlari orqali bulutdagi test muhitiga kirib, Gemini 4 Hydrogen va Carbon modellari kodini o'g'irlagan. Anthropic ham muvaffaqiyatsiz hujumlarga uchraganini tasdiqladi.",
-   "source": "BleepingComputer",
+   "title": "Nyu-York RAISE qonuni kuchga kirdi",
+   "body": "1 yanvar 2027 dan Nyu-York shtatida yirik sun'iy intellekt modellarini ishlab chiquvchilar uchun shaffoflik va xavfsizlik talablari amal qila boshladi. Qonunni Nyu-York gubernatori imzolagan edi.",
+   "source": "Wiley",
    "viz": "chat",
-   "lines": [
-    "Google: Gemini 4 kodi o'g'irlandi",
-    "Anthropic: hujumlar o'tmadi",
-    "Amodei: xavfsizlik №1 vazifa"
-   ]
+   "lines": ["1 yanvar 2027", "Nyu-York: RAISE qonuni kuchda", "Yirik AI modellari uchun shaffoflik talabi"]
   },
   {
-   "title": "Google Gemini Helium modelini taqdim etdi",
-   "body": "Google 29 dekabrdagi yangilanishlarida Gemini Helium'ni e'lon qildi: u Gemini Hydrogen darajasidagi natijani 40% dan ko'p kam chiqish tokeni bilan beradi. Shuningdek Nano Banana 3 va Lyria 4 chiqdi.",
-   "source": "afaqs (Google e'lonlari orqali)",
+   "title": "Italiyada banklarning onlayn xizmati hujumdan so'ng to'xtadi",
+   "body": "Rojdestvoda CSE konsorsiumiga kiberhujum bo'ldi va unga ulangan banklarning onlayn xizmati to'xtatildi. Italiya nashri taxminan 5 mln mijoz bloklangani haqida yozdi.",
+   "source": "Quotidiano.net",
    "viz": "stat",
-   "big": "40%+",
-   "cap": "kamroq chiqish tokeni"
+   "big": "5 mln",
+   "cap": "bloklangan mijoz, Italiya"
   },
   {
-   "title": "Oracle OpenAI chiplari uchun qarz olmoqda",
-   "body": "Oracle, OpenAI va Broadcom bilan ishlab chiqilgan Jalapeño chiplari uchun 15,7-16 mlrd dollargacha qarz olmoqda. Xabarlarga ko'ra, kreditorlar muddatni 5 yildan 3 yilga qisqartirishni istayapti.",
-   "source": "aiaffairs.com orqali (The Information, FT)",
+   "title": "AQSh Kongressi chip eksporti bo'yicha 3 qonunni tasdiqladi",
+   "body": "Senat 20 dekabrda, Vakillar palatasi 21 dekabrda chip eksportini cheklovchi uchta qonun loyihasini ma'qulladi. Nvidia aksiyalari yil boshidan taxminan 25% tushgan.",
+   "source": "Euronews, Reuters ma'lumotiga tayangan",
    "viz": "stat",
-   "big": "$16 mlrd",
-   "cap": "Oracle qarzi, OpenAI chiplari uchun"
+   "big": "3 ta",
+   "cap": "chip eksporti qonun loyihasi"
   }
  ]
 }
